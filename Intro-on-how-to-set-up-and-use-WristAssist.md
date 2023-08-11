@@ -11,12 +11,21 @@ Now I'll show you how to create your own API key in **5 minutes** so that you ca
 
 1. Go to the [OpenAI website](https://platform.openai.com/) and create an account (if you don't already have one).
    <details>
-     <summary><i>View image :framed_picture: </i></summary>
+     <summary><i>View image :framed_picture:</i></summary><br>
      <img src="https://i.imgur.com/Ua87x0C.png" alt="screenshot">
    </details>
 2. Go to the [billing page](https://platform.openai.com/account/billing/overview) and click on "Set up paid account".
    <details>
-     <summary><i>View image :framed_picture:</i></summary>
+     <summary><i>View image :framed_picture:</i></summary><br>
      <img src="https://i.imgur.com/6kxk7FZ.png" alt="screenshot">
    </details>
-3. 
+3. Enter your card details (Again, the card will only be charged a few cents per month depending on your usage. You can check your usage at any time [here](https://platform.openai.com/account/usage))
+   <details>
+     <summary><i>View image :framed_picture:</i></summary><br>
+     <img src="https://i.imgur.com/EC4an3x.png" alt="screenshot">
+   </details>
+4. Now go to the [API keys page](https://platform.openai.com/account/api-keys) and click on "Create new secret key".
+   <details>
+     <summary><i>View image :framed_picture:</i></summary><br>
+     <img src="https://i.imgur.com/6eBOvtw.png" alt="screenshot">
+   </details>
