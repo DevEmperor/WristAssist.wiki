@@ -14,30 +14,30 @@ Now I'll show you how to create your own API key in **5 minutes** so that you ca
 1. Go to the [OpenAI website :earth_africa:](https://platform.openai.com/) and create an account (if you don't already have one).
    <details>
      <summary><i>View screenshot</i></summary><br>
-     <img src="https://i.imgur.com/Ua87x0C.png" alt="screenshot">
+     <img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/01.png" alt="screenshot">
    </details>
 2. Go to the [billing page :dollar:](https://platform.openai.com/account/billing/overview) and click on "Set up paid account".
    <details>
      <summary><i>View screenshot</i></summary><br>
-     <img src="https://i.imgur.com/6kxk7FZ.png" alt="screenshot">
+     <img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/02.png" alt="screenshot">
    </details>
 3. Enter your card details (Again, the card will only be charged a few cents per month depending on your usage. You can check your usage at any time [here :chart_with_upwards_trend:](https://platform.openai.com/account/usage))
    <details>
      <summary><i>View screenshot</i></summary><br>
-     <img src="https://i.imgur.com/EC4an3x.png" alt="screenshot">
+     <img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/03.png" alt="screenshot">
    </details>
 4. Now go to the [API keys page :key:](https://platform.openai.com/account/api-keys) and click on "Create new secret key".
    <details>
      <summary><i>View screenshot</i></summary><br>
-     <img src="https://i.imgur.com/6eBOvtw.png" alt="screenshot">
+     <img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/04.png" alt="screenshot">
    </details>
 5. After giving the key a name (such as "WristAssist"), you have successfully created the key. It starts with "sk-..." and is now displayed to you.<br>To enter this key into the app, click on the QR code on the watch, then click on "Settings" and "Change API key". Now the fun part begins: you have to enter the entire key on the ticklish little keyboard. :unamused: I know it's annoying, but don't worry: after you've confirmed the key, the app is set up. :partying_face: 
    <details>
      <summary><i>View screenshots</i></summary><br>
      <table>
        <tr>
-          <th><img src="https://i.imgur.com/Ri08uh6.png" alt="screenshot"></th>
-          <th><img src="https://i.imgur.com/AOcEMBF.png" alt="screenshot"></th>
+          <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/05.png" alt="screenshot"></th>
+          <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/06.png" alt="screenshot"></th>
        </tr>
      </table>
    </details>
@@ -53,8 +53,8 @@ Click on "New chat" and enter a prompt to start a new chat with the AI. After th
   <summary><i>View screenshots</i></summary><br>
   <table>
     <tr>
-      <th><img src="https://i.imgur.com/VfMcTPo.png" alt="screenshot"></th>
-      <th><img src="https://i.imgur.com/EXCOSqq.png" alt="screenshot"></th>
+      <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/07.png" alt="screenshot"></th>
+      <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/08.png" alt="screenshot"></th>
     </tr>
   </table>
 </details>
@@ -65,8 +65,8 @@ A "Save" icon appears at the end of each chat to save the chat for later. Click 
   <summary><i>View screenshots</i></summary><br>
     <table>
     <tr>
-      <th><img src="https://i.imgur.com/rU0f8UL.png" alt="screenshot"></th>
-      <th><img src="https://i.imgur.com/1nVrRzl.png" alt="screenshot"></th>
+      <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/09.png" alt="screenshot"></th>
+      <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/10.png" alt="screenshot"></th>
     </tr>
   </table>
 </details>
@@ -77,7 +77,7 @@ Click and hold on the title of a saved chat to see information about token usage
   <summary><i>View screenshot</i></summary><br>
   <table>
     <tr>
-      <th><img src="https://i.imgur.com/jGHuw96.png" alt="screenshot"></th>
+      <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/11.png" alt="screenshot"></th>
     </tr>
   </table>
 </details>
@@ -88,7 +88,7 @@ In each saved chat you will find a "Reset" button at the bottom to reset the cha
   <summary><i>View screenshot</i></summary><br>
   <table>
     <tr>
-      <th><img src="https://i.imgur.com/yfIV8XT.png" alt="screenshot"></th>
+      <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/12.png" alt="screenshot"></th>
     </tr>
   </table>
 </details>
@@ -99,7 +99,7 @@ When you press and hold "New chat", you have to enter two prompts: The first is 
   <summary><i>View screenshot</i></summary><br>
   <table>
     <tr>
-      <th><img src="https://i.imgur.com/KLdA7oO.png" alt="screenshot"></th>
+      <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/17.png" alt="screenshot"></th>
     </tr>
   </table>
 </details>
@@ -113,9 +113,9 @@ In the settings, you can set the API key or change some settings for the AI, the
   <summary><i>View screenshots</i></summary><br>
   <table>
     <tr>
-      <th><img src="https://i.imgur.com/o1XCtu4.png" alt="screenshot"></th>
-      <th><img src="https://i.imgur.com/4gdRIM8.png" alt="screenshot"></th>
-      <th><img src="https://i.imgur.com/H6xzxjO.png" alt="screenshot"></th>
+      <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/13.png" alt="screenshot"></th>
+      <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/14.png" alt="screenshot"></th>
+      <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/15.png" alt="screenshot"></th>
     </tr>
   </table>
 </details>
@@ -126,9 +126,9 @@ On the About page you will find the total token consumption, which you can reset
   <summary><i>View screenshot</i></summary><br>
   <table>
     <tr>
-      <th><img src="https://i.imgur.com/ZQliTt5.png" alt="screenshot"></th>
+      <th><img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/16.png" alt="screenshot"></th>
     </tr>
   </table>
 </details>
 
-**I hope you enjoyed this short introduction and that you will have a lot of fun with WristAssist. If you have any further questions or suggestions, please contact me [via email](mailto:contact@devemperor.net) or [open an issue on GitHub](https://github.com/DevEmperor/WristAssist/issues/new). See you soon!**
+**I hope you enjoyed this short introduction and that you will have a lot of fun with WristAssist. If you have any further questions or suggestions, please contact me [via email](mailto:contact@devemperor.net) or [open an issue on GitHub](https://github.com/DevEmperor/WristAssist/issues/new). See you soon! :wave:**
