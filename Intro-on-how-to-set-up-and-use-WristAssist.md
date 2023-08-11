@@ -1,5 +1,6 @@
 **Welcome to this brief introduction to WristAssist. Here I will explain how to create an API key to use the app and what other features the app offers.<br>Let's go! :partying_face:**
 
+<br>
 ## How to get an API key :key: 
 _API Key? What is it?_ :thinking: 
 
@@ -32,8 +33,32 @@ Now I'll show you how to create your own API key in **5 minutes** so that you ca
 5. After giving the key a name (such as "WristAssist"), you have successfully created the key. It starts with "sk-..." and is now displayed to you.<br>To enter this key into the app, click on the QR code on the watch, then click on "Settings" and "Change API key". Now the fun part begins: you have to enter the entire key on the ticklish little keyboard. :unamused: I know it's annoying, but don't worry: after you've confirmed the key, the app is set up. :partying_face: 
    <details>
      <summary><i>View screenshot</i></summary><br>
-     <img src="https://i.imgur.com/Ri08uh6.png" alt="screenshot">
-     <img src="https://i.imgur.com/AOcEMBF.png" alt="screenshot">
+     <table>
+       <tr>
+          <th><img src="https://i.imgur.com/Ri08uh6.png" alt="screenshot"></th>
+          <th><img src="https://i.imgur.com/AOcEMBF.png" alt="screenshot"></th>
+       </tr>
+     </table>
    </details>
 
-## How to use WristAssist and all its cool features :star_struck: 
+<br>
+## How to use WristAssist and all its cool features :star_struck:
+WristAssist is self-explanatory, the app is user-friendly and clearly designed. However, there are some (sometimes rather hidden) functions that I would like to briefly show you here at the beginning:
+
+### Starting a chat with the AI
+Click on "New chat" and enter a prompt to start a new chat with the AI. After the AI has replied, you can send your response with the keyboard icon and continue the conversation.<br>
+<table>
+  <tr>
+    <th><img src="https://i.imgur.com/VfMcTPo.png" alt="screenshot"></th>
+    <th><img src="https://i.imgur.com/EXCOSqq.png" alt="screenshot"></th>
+  </tr>
+</table>
+
+### Save chats for later use
+A "Save" icon appears at the end of each chat to save the chat for later. Click on it and enter a title so that the chat history (and any future changes) is saved under the menu item "Saved chats".<br>
+<table>
+  <tr>
+    <th><img src="https://i.imgur.com/rU0f8UL.png" alt="screenshot"></th>
+    <th><img src="https://i.imgur.com/1nVrRzl.png" alt="screenshot"></th>
+  </tr>
+</table>
