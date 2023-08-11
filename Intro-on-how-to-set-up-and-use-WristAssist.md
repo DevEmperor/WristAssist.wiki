@@ -1,4 +1,4 @@
-**Welcome to this brief introduction to WristAssist. Here I will explain how to create an API key to use the app and what other features the app offers.<br>Let's go! :partying_face:**
+### Welcome to this brief introduction to WristAssist. Here I will explain how to create an API key to use the app and what other features the app offers.<br>Let's go! :partying_face:
 
 <br>
 
@@ -45,7 +45,7 @@ Now I'll show you how to create your own API key in **5 minutes** so that you ca
 <br>
 
 ## How to use WristAssist and all its cool features :star_struck:
-WristAssist is self-explanatory, the app is user-friendly and clearly designed. However, there are some (sometimes rather hidden) functions that I would like to briefly show you here at the beginning:
+**WristAssist is self-explanatory, the app is user-friendly and clearly designed. However, there are some (sometimes rather hidden) functions that I would like to briefly show you here at the beginning:**
 
 ### Starting a chat with the AI :brain: 
 Click on "New chat" and enter a prompt to start a new chat with the AI. After the AI has replied, you can send your response with the keyboard icon and continue the conversation.<br>
@@ -81,3 +81,54 @@ Click and hold on the title of a saved chat to see information about token usage
     </tr>
   </table>
 </details>
+
+### Reset saved chat :arrows_counterclockwise: 
+In each saved chat you will find a "Reset" button at the bottom to reset the chat to the first prompt. This is useful for long chats where only the first prompt is important (e.g. a translator chat).<br>
+<details>
+  <summary><i>View screenshot</i></summary><br>
+  <table>
+    <tr>
+      <th><img src="https://i.imgur.com/yfIV8XT.png" alt="screenshot"></th>
+    </tr>
+  </table>
+</details>
+
+### Set a system role for the AI :robot: 
+When you press and hold "New chat", you have to enter two prompts: The first is for the system role of the AI in this chat, the second is the usual prompt. With the system role, the AI knows how to behave in general in this chat.<br>
+<details>
+  <summary><i>View screenshot</i></summary><br>
+  <table>
+    <tr>
+      <th><img src="https://i.imgur.com/KLdA7oO.png" alt="screenshot"></th>
+    </tr>
+  </table>
+</details>
+
+### Text-to-speech :ear: 
+If you click on a message in the chat, it will be spoken out loud by an artificial voice. This means you don't have to read the small text when you're on the move with headphones if you want to read a longer reply.<br>
+
+### Settings :gear: 
+In the settings, you can set the API key or change some settings for the AI, the behaviour in the chat and the Text-to-speech function.<br>
+<details>
+  <summary><i>View screenshots</i></summary><br>
+  <table>
+    <tr>
+      <th><img src="https://i.imgur.com/o1XCtu4.png" alt="screenshot"></th>
+      <th><img src="https://i.imgur.com/4gdRIM8.png" alt="screenshot"></th>
+      <th><img src="https://i.imgur.com/H6xzxjO.png" alt="screenshot"></th>
+    </tr>
+  </table>
+</details>
+
+### About page :information_source: 
+On the About page you will find the total token consumption, which you can reset with a long click.<br>
+<details>
+  <summary><i>View screenshot</i></summary><br>
+  <table>
+    <tr>
+      <th><img src="https://i.imgur.com/ZQliTt5.png" alt="screenshot"></th>
+    </tr>
+  </table>
+</details>
+
+**I hope you enjoyed this short introduction and that you will have a lot of fun with WristAssist. If you have any further questions or suggestions, please contact me [via email](mailto:contact@devemperor.net) or [open an issue on GitHub](https://github.com/DevEmperor/WristAssist/issues/new). See you soon!**
