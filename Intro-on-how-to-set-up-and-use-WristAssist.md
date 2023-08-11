@@ -1,4 +1,4 @@
-**Welcome to this brief introduction to WristAssist. Here I will explain how to create an API key to use the app and what other features the app offers. Let's go! :partying_face:**
+**Welcome to this brief introduction to WristAssist. Here I will explain how to create an API key to use the app and what other features the app offers.<br>Let's go! :partying_face:**
 
 ## How to get an API key :key: 
 _API Key? What is it?_ :thinking: 
@@ -9,23 +9,31 @@ When creating this key, you will need to provide a credit / debit card, as each 
 
 Now I'll show you how to create your own API key in **5 minutes** so that you can use the app immediately afterwards. :raised_hands: 
 
-1. Go to the [OpenAI website](https://platform.openai.com/) and create an account (if you don't already have one).
+1. Go to the [OpenAI website :earth_africa:](https://platform.openai.com/) and create an account (if you don't already have one).
    <details>
-     <summary><i>View image :framed_picture:</i></summary><br>
+     <summary><i>View screenshot</i></summary><br>
      <img src="https://i.imgur.com/Ua87x0C.png" alt="screenshot">
    </details>
-2. Go to the [billing page](https://platform.openai.com/account/billing/overview) and click on "Set up paid account".
+2. Go to the [billing page :dollar:](https://platform.openai.com/account/billing/overview) and click on "Set up paid account".
    <details>
-     <summary><i>View image :framed_picture:</i></summary><br>
+     <summary><i>View screenshot</i></summary><br>
      <img src="https://i.imgur.com/6kxk7FZ.png" alt="screenshot">
    </details>
-3. Enter your card details (Again, the card will only be charged a few cents per month depending on your usage. You can check your usage at any time [here](https://platform.openai.com/account/usage))
+3. Enter your card details (Again, the card will only be charged a few cents per month depending on your usage. You can check your usage at any time [here :chart_with_upwards_trend:](https://platform.openai.com/account/usage))
    <details>
-     <summary><i>View image :framed_picture:</i></summary><br>
+     <summary><i>View screenshot</i></summary><br>
      <img src="https://i.imgur.com/EC4an3x.png" alt="screenshot">
    </details>
-4. Now go to the [API keys page](https://platform.openai.com/account/api-keys) and click on "Create new secret key".
+4. Now go to the [API keys page :key:](https://platform.openai.com/account/api-keys) and click on "Create new secret key".
    <details>
-     <summary><i>View image :framed_picture:</i></summary><br>
+     <summary><i>View screenshot</i></summary><br>
      <img src="https://i.imgur.com/6eBOvtw.png" alt="screenshot">
    </details>
+5. After giving the key a name (such as "WristAssist"), you have successfully created the key. It starts with "sk-..." and is now displayed to you.<br>To enter this key into the app, click on the QR code on the watch, then click on "Settings" and "Change API key". Now the fun part begins: you have to enter the entire key on the ticklish little keyboard. :unamused: I know it's annoying, but don't worry: after you've confirmed the key, the app is set up. :partying_face: 
+   <details>
+     <summary><i>View screenshot</i></summary><br>
+     <img src="https://i.imgur.com/Ri08uh6.png" alt="screenshot">
+     <img src="https://i.imgur.com/AOcEMBF.png" alt="screenshot">
+   </details>
+
+## How to use WristAssist and all its cool features :star_struck: 
