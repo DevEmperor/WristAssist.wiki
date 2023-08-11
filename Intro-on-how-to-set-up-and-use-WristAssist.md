@@ -9,7 +9,7 @@ When creating this key, you will need to provide a credit / debit card, as each 
 
 Now I'll show you how to create your own API key in **5 minutes** so that you can use the app immediately afterwards. :raised_hands: 
 
-1. Go to the <a href="https://platform.openai.com/" target="_blank">OpenAI website</a> and create an account (if you don't already have one).
+1. Go to the <a onclick="window.open(this.href,'_blank');return false;" href="https://platform.openai.com/">OpenAI website</a> and create an account (if you don't already have one).
    <details>
      <summary><i>View image :framed_picture: </i></summary>
      <img src="https://i.imgur.com/Ua87x0C.png" alt="screenshot">
