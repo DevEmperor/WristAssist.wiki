@@ -43,8 +43,6 @@ Now I'll show you how to create your own API key in **5 minutes** so that you ca
      </table>
    </details>
 
-_**For advanced users:** You can visit [this community project](https://github.com/PawanOsman/ChatGPT#use-our-hosted-api-reverse-proxy) and get **a free API key** to this API proxy. If you choose this option, you will have to change the API host in the settings._
-
 <br>
 
 ## How to use WristAssist and all its cool features :star_struck:
