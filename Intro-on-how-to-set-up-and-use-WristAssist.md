@@ -42,7 +42,7 @@ Now I'll show you how to create your own API key in **5 minutes** so that you ca
      <img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/06.png" alt="screenshot">
    </details>
 6. After giving the key a name (such as "WristAssist"), you have successfully created the key. It starts with "sk-..." and is now displayed to you.<br>To enter this key into the app, click on the QR code on the watch. Now the fun part begins: you have to enter the entire key on the ticklish little keyboard that is going to appear. :unamused: I know it's annoying, but don't worry: after you've confirmed the key, the app is set up. :partying_face:
-<br>(You can always change the API key if you click on "Settings" and "Change API key".)
+<br>(I am currently working on a phone companion app, to make this process easier. Until then, I suggest you to paste the API key to Windows Editor or an equivalent to see the differences between some letters and numbers clearly. And you can always change the API key if you click on "Settings" and "Change API key".)
    <details>
      <summary><i>View screenshot</i></summary><br>
      <img src="https://raw.githubusercontent.com/DevEmperor/WristAssist/master/img/wiki/07.png" alt="screenshot">
